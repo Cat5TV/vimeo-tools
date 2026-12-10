@@ -27,21 +27,21 @@ These prerequisites and API configuration steps apply to the tools in this repos
 <summary><strong>Debian</strong></summary>
 
 ```bash
-sudo apt update && sudo apt install -y whiptail python3 python3-requests
+apt install -y whiptail python3 python3-requests
 
 ```
 
 <summary><strong>RHEL</strong></summary>
 
 ```bash
-sudo dnf install -y newt python3 python3-requests
+dnf install -y newt python3 python3-requests
 
 ```
 
 <summary><strong>Arch</strong></summary>
 
 ```bash
-sudo pacman -S libnewt python python-requests
+pacman -S libnewt python python-requests
 
 ```
 
