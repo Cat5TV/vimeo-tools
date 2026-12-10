@@ -67,7 +67,7 @@ chmod 600 .env
 
 ## 🛡️ Vimeo Library Privacy Guard
 
-A quick "kill switch" and restore utility for large Vimeo libraries. Log your current privacy settings as a baseline, bulk-switch your library to **Unlisted**, **Private**, or **Embed Only**, and restore every video to its original state whenever you're ready.
+A quick, non-destructive "kill switch" and restore utility for large Vimeo libraries. Log your current privacy settings as a baseline, bulk-switch your library to **Unlisted**, **Private**, or **Embed Only**, and restore every video to its original state whenever you're ready.
 
 ### Features
 
